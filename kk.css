@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    color: #222;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* -------- Sidebar -------- */
+.sidebar {
+    width: 270px;
+    background: #fff;
+    padding: 30px 20px;
+    border-right: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.profile {
+    text-align: center;
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 100%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.profile h2 {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.job {
+    font-size: 14px;
+    color: #777;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #333;
+    padding: 8px 0;
+    font-size: 15px;
+    transition: .3s;
+}
+
+.menu a:hover {
+    color: #007bff;
+}
+
+.footer {
+    text-align: center;
+    font-size: 13px;
+    color: #888;
+}
+
+.footer a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+/* -------- Main Content -------- */
+.main {
+    flex: 1;
+    padding: 80px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero h1 {
+    font-size: 60px;
+    line-height: 70px;
+    margin-bottom: 15px;
+}
+
+.hero span {
+    font-weight: 600;
+}
+
+.hero p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 25px;
+    border: 1px solid #111;
+    text-decoration: none;
+    color: #111;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #111;
+    color: #fff;
+}
+
+.hero-img img {
+    width: 380px;
+    max-height: 500px;
+    object-fit: cover;
+}
